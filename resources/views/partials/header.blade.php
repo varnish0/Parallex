@@ -11,6 +11,7 @@
                 <li><a href="{{ route('museum') }}" class="{{ request()->routeIs('museum') ? 'active' : '' }}">Colección</a></li>
                 <li><a href="{{ route('booking') }}" class="{{ request()->routeIs('booking') ? 'active' : '' }}">Reservas</a></li>
                 <li><a href="{{ route('contact') }}" class="{{ request()->routeIs('contact') ? 'active' : '' }}">Contacto</a></li>
+                <li><a href="{{ route('usuario.login') }}" class="{{ request()->routeIs('usuario.login') ? 'active' : '' }}">Login</a></li>
             </ul>
         </nav>
     </header>

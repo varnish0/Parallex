@@ -33,4 +33,9 @@ class ViewController extends Controller
     {
         return view('pages.museum');
     }
+
+    public function usuarioLogin(Request $request)
+    {
+        return view('pages.usuario-login');
+    }
 }
